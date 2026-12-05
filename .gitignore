@@ -1,0 +1,21 @@
+# Local documents and redaction results
+/input/
+/output/
+/output_*/
+*.pdf
+*.doc
+*.docx
+*.docm
+*.xls
+*.xlsx
+*.xlsm
+~$*
+
+# Python environment and local OCR assets
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+/models/
+*.onnx
